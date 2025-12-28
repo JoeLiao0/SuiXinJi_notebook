@@ -33,7 +33,8 @@
 
 | 每日手记 | 心情日历 |
 |:---:|:---:|
-| ![每日记录](https://github.com/user-attachments/assets/56f714bf-09bb-4bb0-884b-e7ef7b07e861) | ![心情日历](https://github.com/user-attachments/assets/845fe913-a4a5-4d13-a7e0-e9aba43b3dec) |
+| ![每日记录](https://github.com/user-attachments/assets/620652e7-d0f1-4b9c-90d6-bdfc82d35279) | ![心情日历](https://github.com/user-attachments/assets/10bcb470-59c3-497e-8f39-eacf2fe64bd8) |
+
 
 ---
 
